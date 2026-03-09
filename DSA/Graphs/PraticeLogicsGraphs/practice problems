@@ -1,0 +1,140 @@
+🟢 Level 1: Warm-Up (Basic Traversal Brain)
+1️⃣ Count Connected Components
+
+Given n nodes and m edges in an undirected graph, return how many connected components exist.
+
+Input:
+
+6 3
+0 1
+2 3
+4 5
+
+Expected output:
+
+3
+
+Hint:
+Loop through all nodes. If not visited → run DFS/BFS → increment count.
+
+2️⃣ Check If Graph Is Connected
+
+Return true if all nodes are reachable from node 0.
+
+That’s literally BFS + count visited nodes.
+
+3️⃣ Detect Cycle in Undirected Graph
+
+If a visited neighbour is not your parent → cycle detected.
+
+This one separates “I memorized traversal” from “I understand traversal.”
+
+🟡 Level 2: Slightly Spicy
+4️⃣ Shortest Path in Unweighted Graph
+
+Given start and end, return shortest distance.
+
+This is pure BFS.
+Because BFS explores level by level.
+
+If you use DFS here, you’re just being dramatic.
+
+5️⃣ Number of Islands (Grid Version)
+
+Given a 2D grid of 1s and 0s:
+
+1 1 0 0
+1 0 0 1
+0 0 1 1
+
+Count connected groups of 1s.
+
+This is graph disguised as grid.
+Classic trap.
+
+Use DFS or BFS.
+
+6️⃣ Flood Fill
+
+Given starting cell and a new color, recolor all connected cells.
+
+Yes, this is literally DFS/BFS again.
+Same logic. Different costume.
+
+🔵 Level 3: Now We’re Cooking
+7️⃣ Detect Cycle in Directed Graph
+
+Use DFS with recursion stack array.
+
+If you see a node in the recursion stack → cycle.
+
+This is where people get confused.
+
+8️⃣ Topological Sort
+
+Only works for Directed Acyclic Graphs (DAG).
+
+Two approaches:
+
+DFS based
+
+Kahn’s Algorithm (BFS based)
+
+Now traversal becomes scheduling logic.
+
+9️⃣ Bipartite Graph Check
+
+Use BFS and color nodes alternately.
+
+If two adjacent nodes have same color → not bipartite.
+
+This one feels like relationship drama but with math.
+
+🔴 Level 4: Respect Level
+🔟 Word Ladder (Leetcode classic)
+
+Transform word A to word B.
+Change one letter at a time.
+Every intermediate word must exist in dictionary.
+
+This is BFS in disguise.
+
+Shortest transformation = BFS.
+
+1️⃣1️⃣ Clone Graph
+
+Given a graph node, create deep copy.
+
+DFS + HashMap.
+
+Now traversal meets memory management.
+
+1️⃣2️⃣ Course Schedule
+
+Given prerequisites, can you finish all courses?
+
+Cycle detection in directed graph.
+
+If cycle → impossible.
+
+Welcome to real-world modeling.
+
+⚡ If You Want a Real Challenge
+
+Solve this:
+
+Given:
+
+7 6
+0 1
+0 2
+1 3
+1 4
+2 5
+5 6
+
+Print BFS levels.
+
+Print DFS discovery time and finish time.
+
+Modify DFS to detect back edges.

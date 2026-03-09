@@ -1,0 +1,16 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.sourcePaths": [
+        ".",
+        "2d array",
+        "Collection",
+        "core concepts",
+        "fun",
+        "interview.java",
+        "practice\\practiceexamples",
+        "Project Chat Box"
+    ],
+    "java.project.referencedLibraries": [
+        "mysql-connector-j-9.3.0\\mysql-connector-j-9.3.0\\mysql-connector-j-9.3.0.jar"
+    ]
+}

@@ -1,0 +1,19 @@
+
+Interfaces and Their Implementing Classes
+
+Interface	   Properties	                             Common Implementations
+List	     Ordered, allows duplicates	                ArrayList, LinkedList, Vector, Stack
+Set	         Unordered, no duplicates	                HashSet, LinkedHashSet, TreeSet
+Queue      	 FIFO	                                    LinkedList, PriorityQueue, ArrayDeque
+Deque	     Double-ended queue (FIFO & LIFO)	        ArrayDeque, LinkedList
+Map	         Key-value pairs, no duplicate keys	        HashMap, LinkedHashMap, TreeMap, Hashtable, ConcurrentHashMap
+
+
+Interface	Important Methods
+List	----add(), get(), remove(), set(), size()
+Set	    ----add(), contains(), remove(), size()
+Queue	----offer(), poll(), peek()
+Deque	----push(), pop(), addFirst(), addLast()
+Map	    ----put(), get(), containsKey(), remove()
+
+

@@ -1,0 +1,53 @@
+🟢 LEVEL 1 — Basic Recursion (Foundation)
+
+These build recursion thinking.
+
+Print numbers from 1 to n
+Print numbers from n to 1
+Sum of first n numbers
+Factorial of n
+Power function → x^n
+Count digits in a number
+Reverse a number
+Check if array is sorted
+Linear search using recursion
+Binary search using recursion
+
+🟡 LEVEL 2 — Recursion on Strings
+
+Now it gets interesting.
+
+Remove all 'a' from string
+Remove a substring from string
+Check if string is palindrome
+Skip a word from string
+Generate all subsequences of a string
+Count number of subsequences
+Print subsequences whose sum = target
+
+🟠 LEVEL 3 — Pattern Based Recursion
+
+Print all permutations of a string
+Permutations with duplicates handled
+Generate all subsets of array
+Generate all balanced parentheses
+Dice throw combinations to reach target
+Letter combinations of phone number
+
+🔴 LEVEL 4 — Backtracking (Real Interview Level)
+
+N-Queens
+Sudoku solver
+Rat in a maze
+Word search in grid
+Combination sum
+Kth permutation sequence
+
+🔥 LEVEL 5 — Hardcore Thinking
+
+Tower of Hanoi
+Josephus problem
+Palindrome partitioning
+Restore IP addresses
+Generate parentheses with multiple bracket types
+Expression add operators
